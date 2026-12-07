@@ -16,14 +16,16 @@ Claude cloud workspace; nothing needs to be installed on a local computer.
 
 ```
 napoleon/            HyperFrames project (index.html is the root composition)
-  script/            narration scripts (text)
+  script/            script.md, storyboard.md, narration.json (source of truth), timings.json
   images/            illustrations (SVG/HTML or uploaded public-domain art)
   audio/             generated narration (not committed)
   scenes/            sub-compositions for the full documentary
   output/            rendered MP4s (not committed)
-  sources/           research notes and references
+  sources/           fact-check.md (every claim, status and source)
   vendor/            GSAP and fonts (small, committed)
-tools/tts.py         Kokoro narration generator
+tools/tts.py         Kokoro narration for one text file
+tools/narrate.py     narrates every scene in napoleon/script/narration.json and measures timing
+tools/voice_sample.py  renders one comparison paragraph with several voices
 scripts/setup.sh     installs dependencies and downloads models
 scripts/render-test.sh  narrates, checks, renders the 10 s test
 models/              Kokoro model files (not committed)
