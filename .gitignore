@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+.venv/
+__pycache__/
+
+# Models and large binaries (never commit)
+models/
+*.onnx
+*.bin
+*.pt
+*.pth
+
+# Generated media
+napoleon/output/*
+!napoleon/output/.gitkeep
+napoleon/audio/*
+!napoleon/audio/.gitkeep
+*.mp4
+*.mov
+*.webm
+*.wav
+*.mp3
+*.flac
+
+# Scratch
+.cache/
+tmp/
+
+# HyperFrames working data
+napoleon/.hyperframes/
+napoleon/renders/

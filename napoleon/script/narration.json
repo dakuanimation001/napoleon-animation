@@ -1,0 +1,111 @@
+{
+ "voice": "bm_george",
+ "speed": 0.95,
+ "scenes": [
+  {
+   "id": 1,
+   "title": "The Crown",
+   "act": "Hook",
+   "text": "December second, eighteen oh-four. Inside Notre-Dame, a man takes a crown, and places it on his own head. Nearly twenty years earlier, he was a sixteen-year-old artillery officer from a small island. This is the story of Napoleon Bonaparte.",
+   "words": 39
+  },
+  {
+   "id": 2,
+   "title": "An Island Boy",
+   "act": "I",
+   "text": "He was born on the fifteenth of August, seventeen sixty-nine, in Ajaccio, Corsica, just as the island came under French rule. Sent to military schools in France, he graduated in seventeen eighty-five, ranked forty-second of fifty-eight, and joined the artillery.",
+   "words": 40
+  },
+  {
+   "id": 3,
+   "title": "Toulon",
+   "act": "I",
+   "text": "Then the Revolution changed everything. In August seventeen ninety-three, royalists handed the port of Toulon to the British fleet. Captain Bonaparte, commanding the artillery, targeted the hill forts above the harbor. The assault began at midnight on the sixteenth of December. Two days later, Toulon fell, and at twenty-four, he was a general.",
+   "words": 53
+  },
+  {
+   "id": 4,
+   "title": "Whiff of Grapeshot",
+   "act": "I",
+   "text": "In October seventeen ninety-five, royalists marched on the government in Paris. Bonaparte, summoned by Paul Barras, met them with cannon fire. His reward was command of the army in Italy.",
+   "words": 30
+  },
+  {
+   "id": 5,
+   "title": "Italy",
+   "act": "I",
+   "text": "In March seventeen ninety-six, aged twenty-six, he took over an underfunded, demoralized army, and married Joséphine days before leaving. Within two years, victories at Lodi, Arcole and Rivoli helped force Austria to sign the Treaty of Campo Formio. France had a new hero.",
+   "words": 43
+  },
+  {
+   "id": 6,
+   "title": "Egypt",
+   "act": "I",
+   "text": "In seventeen ninety-eight, he led forty thousand men to Egypt. At the Pyramids, his squares broke the charge of the Mamluk cavalry. But eleven days later, Nelson destroyed the French fleet at the Nile, stranding the army. In seventeen ninety-nine, Bonaparte slipped past the British navy and sailed home.",
+   "words": 49
+  },
+  {
+   "id": 7,
+   "title": "Brumaire",
+   "act": "II",
+   "text": "The Directory was failing. On the ninth of November, seventeen ninety-nine, Bonaparte and his allies moved to seize power. When his speech faltered, his brother Lucien and General Murat sent in the grenadiers. By the end of the next day, France had a new government, and he was First Consul.",
+   "words": 50
+  },
+  {
+   "id": 8,
+   "title": "The Consul",
+   "act": "II",
+   "text": "As First Consul, he rebuilt France. Even a narrow escape at Marengo was sold as glory. He backed the creation of the Bank of France, signed a Concordat with the Pope, and in eighteen oh-two, a vote made him Consul for life.",
+   "words": 42
+  },
+  {
+   "id": 9,
+   "title": "The Other Ledger",
+   "act": "II",
+   "text": "But power had a price. In eighteen oh-two, he moved to restore slavery in the French colonies, which the Revolution had abolished in seventeen ninety-four. In Saint-Domingue, his army was defeated, and Haiti became independent. Elsewhere, slavery lasted until eighteen forty-eight. At home, political clubs were banned, critics were watched, and the newspapers of Paris shrank from more than seventy to just four, all under government control.",
+   "words": 67
+  },
+  {
+   "id": 10,
+   "title": "Emperor",
+   "act": "II",
+   "text": "In March eighteen oh-four, his Civil Code gave France one set of laws, equal for all male citizens, though it strengthened men's authority over their families. That December came the coronation. A year later, to the day, at Austerlitz, about seventy thousand Frenchmen faced some ninety thousand Russians and Austrians. He split their army at the Pratzen Heights, and crushed it. It was his greatest victory.",
+   "words": 66
+  },
+  {
+   "id": 11,
+   "title": "Russia",
+   "act": "III",
+   "text": "But victory fed ambition. In June eighteen twelve, he marched into Russia with roughly half a million men, drawn from across his empire. He reached Moscow in September, but the city burned, and no surrender came. After a month, he turned back. Hunger, cold and Cossack raids destroyed the army. Only a fraction came home.",
+   "words": 55
+  },
+  {
+   "id": 12,
+   "title": "The Fall",
+   "act": "III",
+   "text": "Europe rose against him. In October eighteen thirteen, at Leipzig, the Battle of the Nations, he was beaten. Paris fell at the end of March, and in April eighteen fourteen, he abdicated and was sent to the island of Elba.",
+   "words": 40
+  },
+  {
+   "id": 13,
+   "title": "Waterloo",
+   "act": "III",
+   "text": "Less than a year later, he escaped. In March eighteen fifteen, he landed in France with about a thousand men, and the soldiers sent to stop him joined him instead. But on the eighteenth of June, at Waterloo, Wellington held, the Prussians arrived, and the Imperial Guard broke.",
+   "words": 48
+  },
+  {
+   "id": 14,
+   "title": "Saint Helena",
+   "act": "Conclusion",
+   "text": "He was exiled to Saint Helena, a remote island in the South Atlantic. There, he dictated his memoirs. He died on the fifth of May, eighteen twenty-one, aged fifty-one. The cause of death is still debated.",
+   "words": 36
+  },
+  {
+   "id": 15,
+   "title": "Legacy",
+   "act": "Conclusion",
+   "text": "Nineteen years later, France brought his remains home to Paris. They rest today beneath the dome of Les Invalides. His wars cost countless lives, and his rule silenced opposition. Yet his Civil Code influenced laws across Europe and beyond. Soldier, reformer, autocrat: Napoleon remains one of history's most debated figures.",
+   "words": 50
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en" data-resolution="landscape">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="vendor/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Cardo"; font-style: normal; font-weight: 400; src: url("vendor/fonts/Cardo-Regular.ttf") format("truetype"); }
+      @font-face { font-family: "Cardo"; font-style: italic; font-weight: 400; src: url("vendor/fonts/Cardo-Italic.ttf") format("truetype"); }
+      :root {
+        --ground: #140d0a;
+        --ink: #f3e6c8;
+        --gold: #d9a441;
+        --font-display: "Cardo", Georgia, serif;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1920px; height: 1080px; overflow: hidden; background: var(--ground); }
+      #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; font-family: var(--font-display); }
+      #art { position: absolute; inset: 0; width: 1920px; height: 1080px; transform-origin: 62% 58%; }
+      #shade { position: absolute; inset: 0;
+        background:
+          radial-gradient(ellipse at 50% 55%, rgba(20,13,10,0) 35%, rgba(20,13,10,.78) 100%),
+          linear-gradient(180deg, rgba(20,13,10,.55) 0%, rgba(20,13,10,0) 38%, rgba(20,13,10,0) 62%, rgba(20,13,10,.7) 100%); }
+      #title { position: absolute; left: 0; width: 1920px; top: 225px; text-align: center; color: var(--ink); }
+      #kicker { font-size: 34px; letter-spacing: .5em; text-transform: uppercase; color: var(--gold); }
+      #name { font-size: 108px; white-space: nowrap; letter-spacing: .06em; margin-top: 26px; text-shadow: 0 6px 40px rgba(0,0,0,.65); }
+      #rule { width: 560px; height: 3px; margin: 30px auto 0; background: linear-gradient(90deg, transparent, var(--gold), transparent); }
+      #sub { font-size: 50px; font-style: italic; margin-top: 26px; color: var(--ink); text-shadow: 0 3px 20px rgba(0,0,0,.7); }
+      #caption { position: absolute; left: 140px; bottom: 120px; color: var(--ink); }
+      #caption .line { width: 90px; height: 4px; background: var(--gold); margin-bottom: 22px; transform-origin: left center; }
+      #caption .place { font-size: 64px; letter-spacing: .04em; text-shadow: 0 4px 24px rgba(0,0,0,.8); }
+      #caption .year { font-size: 36px; letter-spacing: .3em; color: var(--gold); margin-top: 10px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="10" data-width="1920" data-height="1080">
+
+      <!-- Background illustration (SVG, original artwork) -->
+      <svg id="art" class="clip" data-start="0" data-duration="10" data-track-index="0"
+           viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#1b1a33"/>
+            <stop offset=".35" stop-color="#6a3b4e"/>
+            <stop offset=".62" stop-color="#d9743a"/>
+            <stop offset=".8" stop-color="#f2b05a"/>
+          </linearGradient>
+          <radialGradient id="sun" cx=".5" cy=".5" r=".5">
+            <stop offset="0" stop-color="#fff0c0"/>
+            <stop offset=".45" stop-color="#ffd27a" stop-opacity=".95"/>
+            <stop offset="1" stop-color="#f2994a" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <rect width="1920" height="1080" fill="url(#sky)"/>
+        <circle cx="1240" cy="640" r="330" fill="url(#sun)"/>
+        <circle cx="1240" cy="640" r="92" fill="#ffe9a8"/>
+        <!-- drifting smoke / cloud bands -->
+        <g id="clouds" fill="#2a1d2b" opacity=".55">
+          <ellipse cx="420" cy="250" rx="360" ry="34"/>
+          <ellipse cx="1500" cy="190" rx="430" ry="30"/>
+          <ellipse cx="900" cy="400" rx="300" ry="24"/>
+          <ellipse cx="1650" cy="470" rx="260" ry="22"/>
+        </g>
+        <!-- far ridge -->
+        <path d="M0 720 C240 650 420 700 640 668 C900 630 1100 700 1340 676 C1560 654 1760 700 1920 676 L1920 1080 L0 1080Z" fill="#5a2f3a"/>
+        <!-- distant army: columns of tiny soldiers with a tricolour banner -->
+        <g id="army" fill="#2b1620">
+          <g transform="translate(1160 676)">
+            <rect x="0" y="-26" width="9" height="26"/><rect x="22" y="-26" width="9" height="26"/>
+            <rect x="44" y="-26" width="9" height="26"/><rect x="66" y="-26" width="9" height="26"/>
+            <rect x="88" y="-26" width="9" height="26"/><rect x="110" y="-26" width="9" height="26"/>
+            <rect x="132" y="-26" width="9" height="26"/><rect x="154" y="-26" width="9" height="26"/>
+            <rect x="176" y="-26" width="9" height="26"/><rect x="198" y="-26" width="9" height="26"/>
+            <rect x="99" y="-96" width="3" height="70"/>
+          </g>
+          <g transform="translate(1160 676)">
+            <rect x="102" y="-96" width="22" height="10" fill="#2f4f9e"/>
+            <rect x="124" y="-96" width="22" height="10" fill="#e8e0d0"/>
+            <rect x="146" y="-96" width="22" height="10" fill="#b8312f"/>
+          </g>
+          <g transform="translate(700 668)">
+            <rect x="0" y="-22" width="8" height="22"/><rect x="20" y="-22" width="8" height="22"/>
+            <rect x="40" y="-22" width="8" height="22"/><rect x="60" y="-22" width="8" height="22"/>
+            <rect x="80" y="-22" width="8" height="22"/><rect x="100" y="-22" width="8" height="22"/>
+            <rect x="120" y="-22" width="8" height="22"/>
+          </g>
+        </g>
+        <!-- mid hill -->
+        <path d="M0 820 C300 760 560 800 820 770 C1100 738 1380 800 1640 774 C1780 760 1860 780 1920 772 L1920 1080 L0 1080Z" fill="#3a1d2a"/>
+        <!-- cannon silhouette on mid hill -->
+        <g fill="#1b0f16" transform="translate(300 790)">
+          <circle cx="0" cy="0" r="30"/><circle cx="0" cy="0" r="10" fill="#3a1d2a"/>
+          <rect x="-8" y="-24" width="150" height="22" rx="8" transform="rotate(-14)"/>
+          <rect x="-4" y="-6" width="64" height="10"/>
+        </g>
+        <!-- foreground ridge -->
+        <path d="M0 930 C260 880 540 920 780 896 C1080 866 1300 930 1560 904 C1720 888 1840 902 1920 896 L1920 1080 L0 1080Z" fill="#1d0f17"/>
+        <!-- the general: silhouette on the ridge (greatcoat, bicorne hat, spyglass) -->
+        <g id="general" fill="#0f070d" transform="translate(1690 902)">
+          <path d="M-46 0 L-34 -150 C-30 -190 -16 -206 0 -206 C16 -206 30 -190 34 -150 L46 0 Z"/>
+          <path d="M-22 -204 L-38 -176 C-20 -192 20 -192 38 -176 L22 -204 Z"/>
+          <circle cx="0" cy="-226" r="23"/>
+          <path d="M-68 -230 L-50 -274 Q0 -258 50 -274 L68 -230 Q0 -246 -68 -230Z"/>
+          
+          <rect x="-12" y="-146" width="24" height="46" opacity=".0"/>
+          <rect x="30" y="-166" width="92" height="9" rx="4" transform="rotate(-26 30 -166)"/>
+        </g>
+        <!-- foreground grass tufts -->
+        <g stroke="#0f070d" stroke-width="4" stroke-linecap="round" fill="none" opacity=".9">
+          <path d="M120 1040 q10 -60 26 -90"/><path d="M146 1040 q4 -50 28 -70"/>
+          <path d="M1760 1050 q-8 -64 -24 -96"/><path d="M1790 1050 q0 -54 -26 -76"/>
+          <path d="M860 1060 q8 -48 20 -70"/><path d="M890 1060 q-4 -40 -22 -60"/>
+        </g>
+      </svg>
+      <div id="shade" class="clip" data-start="0" data-duration="10" data-track-index="1"></div>
+
+      <!-- Title card -->
+      <div id="title" class="clip" data-start="0" data-duration="5.2" data-track-index="2">
+        <div id="kicker">A Documentary</div>
+        <div id="name">NAPOLEON BONAPARTE</div>
+        <div id="rule"></div>
+        <div id="sub">The Rise of an Emperor</div>
+      </div>
+
+      <!-- Lower-third caption -->
+      <div id="caption" class="clip" data-start="5.0" data-duration="5" data-track-index="3">
+        <div class="line"></div>
+        <div class="place">Paris, France</div>
+        <div class="year">1799</div>
+      </div>
+
+      <!-- Narration (Kokoro, voice bm_george) -->
+      <audio id="narration" src="audio/test-narration.wav" data-start="0.8" data-duration="7.4" data-track-index="4" data-volume="1"></audio>
+    </div>
+
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+
+      // Slow push-in on the illustration for the whole 10 s
+      tl.fromTo("#art", { scale: 1.0, x: 0 }, { scale: 1.09, x: -26, duration: 10, ease: "none" }, 0);
+      tl.fromTo("#clouds", { x: -40 }, { x: 40, duration: 10, ease: "none" }, 0);
+
+
+      // Title card entrance
+      tl.fromTo("#kicker", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.8, ease: "power3.out" }, 0.35);
+      tl.fromTo("#name", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 1.3, ease: "power3.out" }, 0.55);
+      tl.fromTo("#rule", { scaleX: 0 }, { scaleX: 1, duration: 0.9, ease: "power2.out" }, 1.4);
+      tl.fromTo("#sub", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.9, ease: "power2.out" }, 1.7);
+      // Title card exit
+      tl.to("#title", { opacity: 0, y: -24, duration: 0.8, ease: "power2.in" }, 4.3);
+
+      // Lower-third caption
+      tl.fromTo("#caption .line", { scaleX: 0 }, { scaleX: 1, duration: 0.6, ease: "power2.out" }, 5.2);
+      tl.fromTo("#caption .place", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.8, ease: "power3.out" }, 5.35);
+      tl.fromTo("#caption .year", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.8, ease: "power3.out" }, 5.6);
+      tl.to("#caption", { opacity: 0, duration: 0.7, ease: "power2.in" }, 8.4);
+
+      // Fade out to black
+      tl.to("#root", { opacity: 0, duration: 0.9, ease: "power2.in" }, 9.1);
+
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
