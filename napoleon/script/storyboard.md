@@ -74,7 +74,7 @@ One look for all 15 scenes, extending the 10-second test.
 
 ## 2. Audio plan
 
-**Voice:** `bm_george` is the current choice. Samples of `bm_george`, `bm_lewis` and `am_michael` reading the same paragraph are in the chat. Pick one and I lock it in. All three get the same pronunciation test (Ajaccio, Joséphine, Marengo, Austerlitz, Les Invalides).
+**Voice: `bm_george` (LOCKED, chosen by you).** Compared against `bm_lewis` and `am_michael` on the same paragraph. Pronunciation test still to run on the final text (Ajaccio, Joséphine, Marengo, Austerlitz, Les Invalides, Pratzen); respelling goes in the TTS text only, never the subtitles.
 
 **Music:** cinematic orchestral, supplied by you (royalty-free). I cannot generate orchestral music here. Until then, the render uses a quiet synthesized drone as a clearly marked temporary bed. Cue plan, so you can choose or commission tracks:
 
@@ -268,6 +268,6 @@ Format: **Narration** is the exact script text. All times are from `timings.json
 ## 6. Decisions still needed
 
 1. **Script v2 and scene 9:** approve the wording, or list changes. Optional additions are listed in `script.md` (Enghien execution, 1801 deportations, Toussaint Louverture).
-2. **Voice:** choose `bm_george`, `bm_lewis` or `am_michael` after listening to the samples.
+2. **Voice:** done. `bm_george` is locked.
 3. **Whisper:** OK to install it as the first production step, for subtitle timing?
 4. **Storyboard:** approve the visual treatment of Scene 9 (documents, ships, maps and ledger; no depictions of suffering), or ask for a different approach.

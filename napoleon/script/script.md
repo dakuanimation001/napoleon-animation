@@ -2,7 +2,7 @@
 ### Script v2 (DRAFT, awaiting approval)
 
 - **Runtime:** 5:12.3 (312 s). This is measured, not estimated: Kokoro narrated all 15 scenes (708 words, 282 s of speech), plus 1.7 s of breathing room after each scene, a 2 s lead-in and a 3 s end card.
-- **Voice:** `bm_george` at speed 0.95. Two other voices are being compared; see `storyboard.md`.
+- **Voice:** `bm_george` at speed 0.95. Chosen by you after comparing `bm_lewis` and `am_michael`.
 - **Single source of truth:** the narration lives in `narration.json`. This file is generated from it, together with `timings.json`. Edit the JSON, not this file.
 - **Facts:** every claim is listed in `../sources/fact-check.md` with a status and a source.
 
