@@ -107,5 +107,16 @@
    "text": "Nineteen years later, France brought his remains home to Paris. They rest today beneath the dome of Les Invalides. His wars cost countless lives, and his rule silenced opposition. Yet his Civil Code influenced laws across Europe and beyond. Soldier, reformer, autocrat: Napoleon remains one of history's most debated figures.",
    "words": 50
   }
- ]
+ ],
+ "respell": {
+  "Les Invalides": "Lay Zan-va-leed",
+  "Austerlitz": "Oss-ter-lits",
+  "Mamluk": "Mam-look",
+  "Arcole": "Ar-kol",
+  "Rivoli": "Riv-oh-lee",
+  "Saint-Domingue": "San Doh-mang",
+  "Barras": "Ba-rah",
+  "Murat": "Mew-rah"
+ },
+ "respell_note": "Spoken audio only. Subtitles keep the normal spelling. Chosen by testing each name with Kokoro and Whisper (tools in scratchpad) and standard French/English dictionary pronunciations."
 }

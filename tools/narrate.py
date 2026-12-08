@@ -13,9 +13,13 @@ out = pathlib.Path(sys.argv[1]); out.mkdir(parents=True, exist_ok=True)
 voice = sys.argv[2] if len(sys.argv) > 2 else data["voice"]
 speed = float(sys.argv[3]) if len(sys.argv) > 3 else data["speed"]
 k = Kokoro(str(root / "models/kokoro-v1.0.onnx"), str(root / "models/voices-v1.0.bin"))
+respell = data.get("respell", {})
+def spoken(txt):
+    for a, b in respell.items(): txt = txt.replace(a, b)
+    return txt
 timings, total = [], 0.0
 for s in data["scenes"]:
-    samples, sr = k.create(s["text"], voice=voice, speed=speed, lang="en-gb")
+    samples, sr = k.create(spoken(s["text"]), voice=voice, speed=speed, lang="en-gb")
     dur = len(samples) / sr
     sf.write(out / f"scene-{s['id']:02d}.wav", samples, sr)
     timings.append({"id": s["id"], "title": s["title"], "words": s["words"], "speech_seconds": round(dur, 2)})
