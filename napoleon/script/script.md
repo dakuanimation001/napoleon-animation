@@ -1,9 +1,9 @@
 # Napoleon Bonaparte: The Rise of an Emperor
 ### Script v2 (DRAFT, awaiting approval)
 
-- **Runtime:** 5:12.3 (312 s). This is measured, not estimated: Kokoro narrated all 15 scenes (708 words, 282 s of speech), plus 1.7 s of breathing room after each scene, a 2 s lead-in and a 3 s end card.
+- **Runtime:** 5:13.2 (313 s). Measured, not estimated: Kokoro narrated all 15 scenes (708 words, 283 s of speech), plus 1.7 s after each scene, a 2 s lead-in and a 3 s end card.
 - **Voice:** `bm_george` at speed 0.95. Chosen by you after comparing `bm_lewis` and `am_michael`.
-- **Single source of truth:** the narration lives in `narration.json`. This file is generated from it, together with `timings.json`. Edit the JSON, not this file.
+- **Single source of truth:** the narration lives in `narration.json`. This file is generated from it and `timings.json` by `tools/build_timings.py`. Edit the JSON, not this file.
 - **Facts:** every claim is listed in `../sources/fact-check.md` with a status and a source.
 
 | # | Scene | Act | Start | Dur | Words |
@@ -15,14 +15,14 @@
 | 5 | Italy | I | 1:18.4 | 21 s | 43 |
 | 6 | Egypt | I | 1:39.0 | 22 s | 49 |
 | 7 | Brumaire | II | 2:00.7 | 20 s | 50 |
-| 8 | The Consul | II | 2:20.5 | 16 s | 42 |
-| 9 | The Other Ledger | II | 2:36.4 | 28 s | 67 |
-| 10 | Emperor | II | 3:04.4 | 27 s | 66 |
-| 11 | Russia | III | 3:31.2 | 22 s | 55 |
-| 12 | The Fall | III | 3:53.5 | 17 s | 40 |
-| 13 | Waterloo | III | 4:10.4 | 19 s | 48 |
-| 14 | Saint Helena | Conclusion | 4:29.8 | 16 s | 36 |
-| 15 | Legacy | Conclusion | 4:45.6 | 27 s | 50 |
+| 8 | The Consul | II | 2:20.5 | 17 s | 42 |
+| 9 | The Other Ledger | II | 2:37.3 | 28 s | 67 |
+| 10 | Emperor | II | 3:05.3 | 27 s | 66 |
+| 11 | Russia | III | 3:32.1 | 22 s | 55 |
+| 12 | The Fall | III | 3:54.4 | 17 s | 40 |
+| 13 | Waterloo | III | 4:11.3 | 19 s | 48 |
+| 14 | Saint Helena | Conclusion | 4:30.7 | 16 s | 36 |
+| 15 | Legacy | Conclusion | 4:46.5 | 27 s | 50 |
 
 Turning points: Toulon (1793), Brumaire (1799), Austerlitz (1805, the peak), Russia (1812, the break), Waterloo (1815, the end). Scene 9 is the balancing section on slavery, press control and political opposition.
 
@@ -55,32 +55,32 @@ In seventeen ninety-eight, he led forty thousand men to Egypt. At the Pyramids, 
 ### Scene 7: Brumaire (2:00.7 - 2:20.5)
 The Directory was failing. On the ninth of November, seventeen ninety-nine, Bonaparte and his allies moved to seize power. When his speech faltered, his brother Lucien and General Murat sent in the grenadiers. By the end of the next day, France had a new government, and he was First Consul.
 
-### Scene 8: The Consul (2:20.5 - 2:36.4)
+### Scene 8: The Consul (2:20.5 - 2:37.3)
 As First Consul, he rebuilt France. Even a narrow escape at Marengo was sold as glory. He backed the creation of the Bank of France, signed a Concordat with the Pope, and in eighteen oh-two, a vote made him Consul for life.
 
-### Scene 9: The Other Ledger (2:36.4 - 3:04.4)
+### Scene 9: The Other Ledger (2:37.3 - 3:05.3)
 But power had a price. In eighteen oh-two, he moved to restore slavery in the French colonies, which the Revolution had abolished in seventeen ninety-four. In Saint-Domingue, his army was defeated, and Haiti became independent. Elsewhere, slavery lasted until eighteen forty-eight. At home, political clubs were banned, critics were watched, and the newspapers of Paris shrank from more than seventy to just four, all under government control.
 
-### Scene 10: Emperor (3:04.4 - 3:31.2)
+### Scene 10: Emperor (3:05.3 - 3:32.1)
 In March eighteen oh-four, his Civil Code gave France one set of laws, equal for all male citizens, though it strengthened men's authority over their families. That December came the coronation. A year later, to the day, at Austerlitz, about seventy thousand Frenchmen faced some ninety thousand Russians and Austrians. He split their army at the Pratzen Heights, and crushed it. It was his greatest victory.
 
 ## ACT III: THE FALL
 
-### Scene 11: Russia (3:31.2 - 3:53.5)
+### Scene 11: Russia (3:32.1 - 3:54.4)
 But victory fed ambition. In June eighteen twelve, he marched into Russia with roughly half a million men, drawn from across his empire. He reached Moscow in September, but the city burned, and no surrender came. After a month, he turned back. Hunger, cold and Cossack raids destroyed the army. Only a fraction came home.
 
-### Scene 12: The Fall (3:53.5 - 4:10.4)
+### Scene 12: The Fall (3:54.4 - 4:11.3)
 Europe rose against him. In October eighteen thirteen, at Leipzig, the Battle of the Nations, he was beaten. Paris fell at the end of March, and in April eighteen fourteen, he abdicated and was sent to the island of Elba.
 
-### Scene 13: Waterloo (4:10.4 - 4:29.8)
+### Scene 13: Waterloo (4:11.3 - 4:30.7)
 Less than a year later, he escaped. In March eighteen fifteen, he landed in France with about a thousand men, and the soldiers sent to stop him joined him instead. But on the eighteenth of June, at Waterloo, Wellington held, the Prussians arrived, and the Imperial Guard broke.
 
 ## CONCLUSION
 
-### Scene 14: Saint Helena (4:29.8 - 4:45.6)
+### Scene 14: Saint Helena (4:30.7 - 4:46.5)
 He was exiled to Saint Helena, a remote island in the South Atlantic. There, he dictated his memoirs. He died on the fifth of May, eighteen twenty-one, aged fifty-one. The cause of death is still debated.
 
-### Scene 15: Legacy (4:45.6 - 5:12.3)
+### Scene 15: Legacy (4:46.5 - 5:13.2)
 Nineteen years later, France brought his remains home to Paris. They rest today beneath the dome of Les Invalides. His wars cost countless lives, and his rule silenced opposition. Yet his Civil Code influenced laws across Europe and beyond. Soldier, reformer, autocrat: Napoleon remains one of history's most debated figures.
 
 ---
@@ -91,4 +91,4 @@ Nineteen years later, France brought his remains home to Paris. They rest today 
 2. **Left out on purpose** to keep Scene 9 short: the 1804 seizure and execution of the Duke of Enghien, the 1801 deportation of about 100 Jacobin militants to Guiana, the capture and death of Toussaint Louverture (1802-1803), and the 1802 vote totals. Each is sourced in the fact-check file if you want any added.
 3. **Rounded figures.** Austerlitz is "about seventy thousand" against "some ninety thousand" and Russia is "roughly half a million", because sources differ. See the fact-check file.
 4. **Nuance on 1794.** The 1794 abolition decree never took effect in every colony (Martinique was British-occupied, and landowners resisted in the Indian Ocean). The narration says the Revolution "had abolished" slavery, which is accurate as a decree. Say if you want a more precise line.
-5. **Pronunciation.** Test results are in the voice comparison samples (Ajaccio, Joséphine, Marengo, Austerlitz, Les Invalides). Respelling can be added to the TTS text without changing the subtitles.
+5. **Pronunciation.** The pronunciation of Ajaccio, Joséphine, Marengo, Austerlitz, Les Invalides and Pratzen is checked on the final narration. Respelling goes in the TTS text only, never the subtitles.

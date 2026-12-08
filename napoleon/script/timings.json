@@ -4,7 +4,7 @@
  "pad_between_scenes": 1.7,
  "lead_in": 2.0,
  "end_card": 3.0,
- "total_seconds": 312.3,
+ "total_seconds": 313.2,
  "scenes": [
   {
    "id": 1,
@@ -79,82 +79,82 @@
   {
    "id": 8,
    "title": "The Consul",
-   "words": 39,
-   "speech_seconds": 14.17,
+   "words": 42,
+   "speech_seconds": 15.08,
    "start": 140.5,
-   "duration": 15.9,
+   "duration": 16.8,
    "narration_start": 140.5,
-   "end": 156.4
+   "end": 157.3
   },
   {
    "id": 9,
    "title": "The Other Ledger",
    "words": 67,
    "speech_seconds": 26.26,
-   "start": 156.4,
+   "start": 157.3,
    "duration": 28.0,
-   "narration_start": 156.4,
-   "end": 184.4
+   "narration_start": 157.3,
+   "end": 185.3
   },
   {
    "id": 10,
    "title": "Emperor",
    "words": 66,
    "speech_seconds": 25.13,
-   "start": 184.4,
+   "start": 185.3,
    "duration": 26.8,
-   "narration_start": 184.4,
-   "end": 211.2
+   "narration_start": 185.3,
+   "end": 212.1
   },
   {
    "id": 11,
    "title": "Russia",
    "words": 55,
    "speech_seconds": 20.65,
-   "start": 211.2,
+   "start": 212.1,
    "duration": 22.3,
-   "narration_start": 211.2,
-   "end": 233.5
+   "narration_start": 212.1,
+   "end": 234.4
   },
   {
    "id": 12,
    "title": "The Fall",
    "words": 40,
    "speech_seconds": 15.21,
-   "start": 233.5,
+   "start": 234.4,
    "duration": 16.9,
-   "narration_start": 233.5,
-   "end": 250.4
+   "narration_start": 234.4,
+   "end": 251.3
   },
   {
    "id": 13,
    "title": "Waterloo",
    "words": 48,
    "speech_seconds": 17.73,
-   "start": 250.4,
+   "start": 251.3,
    "duration": 19.4,
-   "narration_start": 250.4,
-   "end": 269.8
+   "narration_start": 251.3,
+   "end": 270.7
   },
   {
    "id": 14,
    "title": "Saint Helena",
    "words": 36,
    "speech_seconds": 14.12,
-   "start": 269.8,
+   "start": 270.7,
    "duration": 15.8,
-   "narration_start": 269.8,
-   "end": 285.6
+   "narration_start": 270.7,
+   "end": 286.5
   },
   {
    "id": 15,
    "title": "Legacy",
    "words": 50,
    "speech_seconds": 21.97,
-   "start": 285.6,
+   "start": 286.5,
    "duration": 26.7,
-   "narration_start": 285.6,
-   "end": 312.3
+   "narration_start": 286.5,
+   "end": 313.2
   }
  ]
 }

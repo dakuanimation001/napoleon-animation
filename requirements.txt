@@ -1,2 +1,4 @@
 kokoro-onnx
 soundfile
+sherpa-onnx
+numpy

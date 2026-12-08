@@ -1,0 +1,7 @@
+## Editorial notes for review
+
+1. **Balance (new, Scene 9).** The script now states that Napoleon moved to restore slavery in 1802, that France's attempt to retake Saint-Domingue failed and Haiti became independent, that slavery in the remaining French colonies ended only in 1848, and that political clubs were banned, critics watched and Paris newspapers cut from more than seventy to four. The Legacy scene (15) reflects this in one line. Wording was kept factual and brief.
+2. **Left out on purpose** to keep Scene 9 short: the 1804 seizure and execution of the Duke of Enghien, the 1801 deportation of about 100 Jacobin militants to Guiana, the capture and death of Toussaint Louverture (1802-1803), and the 1802 vote totals. Each is sourced in the fact-check file if you want any added.
+3. **Rounded figures.** Austerlitz is "about seventy thousand" against "some ninety thousand" and Russia is "roughly half a million", because sources differ. See the fact-check file.
+4. **Nuance on 1794.** The 1794 abolition decree never took effect in every colony (Martinique was British-occupied, and landowners resisted in the Indian Ocean). The narration says the Revolution "had abolished" slavery, which is accurate as a decree. Say if you want a more precise line.
+5. **Pronunciation.** The pronunciation of Ajaccio, Joséphine, Marengo, Austerlitz, Les Invalides and Pratzen is checked on the final narration. Respelling goes in the TTS text only, never the subtitles.
