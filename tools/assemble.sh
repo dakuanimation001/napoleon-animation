@@ -10,4 +10,4 @@ for i in 01 02 03 04 05 06 07 08 09 10 11 12 13 14 15; do echo "file 'scene-$i.m
 ffmpeg -hide_banner -y -f concat -safe 0 -i napoleon/renders/concat.txt -c copy napoleon/renders/video_nosub.mp4
 ffmpeg -hide_banner -y -i napoleon/renders/video_nosub.mp4 -i "$MIX" \
   -vf "subtitles=napoleon/renders/subs.ass:fontsdir=napoleon/vendor/fonts" \
-  -c:v libx264 -preset veryfast -crf 24 -pix_fmt yuv420p -r 30 -c:a aac -b:a 192k -ar 48000 -shortest -movflags +faststart "$OUT"
+  -c:v libx264 -preset medium -b:v 1100k -maxrate 1500k -bufsize 3000k -pix_fmt yuv420p -r 30 -c:a aac -b:a 192k -ar 48000 -shortest -movflags +faststart "$OUT"

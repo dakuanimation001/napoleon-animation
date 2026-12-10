@@ -188,6 +188,12 @@ def gull(at, g=.05):
     stereo(np.sin(2 * np.pi * np.cumsum(f) / SR) * np.sin(np.pi * tt / .7) ** 2, at, g, rng.uniform(-.7, .7))
 
 
+# Clean mix: no ambience or repeated rhythm effects. Only a few one-shot accents remain (cannon, bell, gavel).
+CLEAN = True
+if CLEAN:
+    def _noop(*a, **k): return None
+    wind = sea = murmur = rain = crackle = tick = creak = gull = quill = swish = clink = roll = snare = timp = thump = _noop
+
 # ---------- music bed ----------
 def hz(m): return 440.0 * 2 ** ((m - 69) / 12)
 

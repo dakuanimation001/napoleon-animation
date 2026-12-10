@@ -16,7 +16,7 @@ def scene11(d):
     s += f'<rect x="-300" y="700" width="2520" height="520" fill="#33404e"/>' + sea(700, "#4a5a6a", "#2a3644", 11)
     s += f'<g id="br11"><rect x="-300" y="770" width="2520" height="26" fill="#1a1612"/>' + "".join(f'<rect x="{x}" y="796" width="60" height="20" fill="#1a1612"/>' for x in range(-300, 2200, 100)) + '</g>'
     s += f'<g id="col11">{row("sol", -300, 770, 60, 56, 1.0, "#10141a", 2, 3)}{row("sol", -330, 770, 60, 56, 1.15, "#161c24", 2, 4)}</g>'
-    s += f'<g id="cn11">{row("horse", -200, 770, 8, 280, .55, "#10141a")}</g>'
+    s += f'<g id="cn11">{row("cav", -200, 770, 8, 280, .6, "#27406f")}</g>'
     s += text(960, 170, "about 500,000 men", 70, "#e8eef2", "middle", True, 4, cls="n500")
     s += napoleon(1500, 700, .8, "grey")
     a = 'mv("#col11",0,8.4,{x:1500});mv("#cn11",0,8.4,{x:1200});hide(".n500",6.6,1.0);show(".n500",0.5,1.0);'
@@ -36,7 +36,7 @@ def scene11(d):
     r += f'<g id="rt11">{row("person", 1820, 880, 20, -82, .9, "#1a2028", 6, 8, 18)}{row("person", 1780, 960, 14, -108, 1.15, "#10141a", 8, 9, 14)}</g>'
     r += "".join(f'<ellipse cx="{300 + i * 220}" cy="{930 + (i % 3) * 20}" rx="60" ry="20" fill="#3a3a44"/>' for i in range(5))
     r += "".join(f'<path d="M{x},{y} q12,-14 26,0 q12,-14 26,0" fill="none" stroke="#0a0a0e" stroke-width="4" class="rv"/>' for x, y in ((400, 300), (620, 380), (900, 260), (1300, 340)))
-    r += f'<g>{use("horse", 1500, 680, .45, "#1a1218")}{use("horse", 1580, 690, .4, "#1a1218")}{use("horse", 1660, 676, .42, "#1a1218")}</g>'
+    r += f'<g>{use("cav", 1500, 680, .5, "#2a3a2a")}{use("cav", 1580, 690, .45, "#2a3a2a")}{use("cav", 1660, 676, .47, "#2a3a2a")}</g>'
     r += napoleon(1000, 960, 1.1, "grey") + snow(115, 150)
     a = 'mv("#rt11",0,7,{x:-480});drift(".snw",0,9,{y:300,x:-180});drift(".rv",0,6,{x:150,y:-20});'
     s3 = Shot(13.4, r, cam=(1.0, 1.05, 0, -60, 0, 0, 960, 700), lt=("The retreat begins", "19 October 1812", .8, 3.8), anim=a, fade_in=.9)
@@ -110,7 +110,7 @@ def scene13(d):
     w = sky("w13", [(0, "#3a4250"), (.6, "#6a7684"), (1, "#8a9288")]) + clouds(132, 7, 60, 300, "#2a323e", .5)
     w += ridge(580, 40, "#4a5a48", 14, rough=.3) + ground(640, "#3a4a38")
     w += f'<g id="red13">' + "".join(block("sol", 200 + i * 360, 700 + (i % 2) * 20, 5, 4, 36, 34, 1.0, RED) for i in range(5)) + '</g>'
-    w += f'<g id="cv13">' + "".join(use("horse", -200 - i * 130, 860 + (i % 4) * 24, .55, "#1a2a52") for i in range(14)) + '</g>'
+    w += f'<g id="cv13">' + "".join(use("cav", -200 - i * 130, 860 + (i % 4) * 24, .65, "#27406f") for i in range(14)) + '</g>'
     w += f'<g id="pr13">' + "".join(f'<path d="M{1950 + i * 30},{600 + i * 60} L{1650 + i * 30},{600 + i * 60}" stroke="#1a2a52" stroke-width="14" marker-end="none"/><path d="M{1650 + i * 30},{600 + i * 60} l36,-22 v44z" fill="#1a2a52"/>' for i in range(4)) + '</g>'
     w += f'<g id="ig13">{block("gren", 160, 800, 14, 3, 56, 52, 1.2, "#0e1830")}</g>'
     w += f'<g id="sm13">{smoke(133, 960, 700, 18, "#b8b8b0", 80, 260, 900)}</g>' + snow(134, 0) + '<g class="rain">' + "".join(f'<path d="M{(i * 61) % 2000},{(i * 97) % 1100 - 100} l-16,40" stroke="#c8d4e0" stroke-width="2" opacity=".4"/>' for i in range(120)) + "</g>"

@@ -31,7 +31,7 @@ def scene6(d):
     cav = ""
     r = random.Random(61)
     for i in range(46):
-        cav += f'<g class="cv">{use("horse", -200 - r.uniform(0, 700) + (i % 6) * 40, 740 + r.uniform(0, 260), r.uniform(.45, .7), "#6a3a1a")}</g>'
+        cav += f'<g class="cv">{use("cav", -200 - r.uniform(0, 700) + (i % 6) * 40, 740 + r.uniform(0, 260), r.uniform(.5, .75), "#c8902a")}</g>'
     p += f'<g id="cav6">{cav}</g><g id="dust6">{smoke(62, 960, 860, 16, "#e8c890", 70, 80, 900)}</g>'
     p += napoleon(300, 700, 1.1, "officer")
     a = ('mv("#cav6",0.3,4.2,{x:1300},"power1.in");sway("#sq6",4.3,3,3,6);mv("#dust6",0.5,6,{x:80,opacity:.4});')

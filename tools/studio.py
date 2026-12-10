@@ -71,20 +71,36 @@ def sea(y, c1, c2, seed=3, bottom=1200, x0=-300, x1=2220):
 
 
 # ---------- props / symbols ----------
-SYMBOLS = f"""
-<symbol id="sol" overflow="visible"><path d="M-7,0 L-8,-34 Q0,-40 8,-34 L7,0Z" fill="currentColor"/><circle cx="0" cy="-45" r="6" fill="currentColor"/><path d="M-6,-52 h12 v-6 h-12z" fill="currentColor"/><path d="M11,-6 L11,-62" stroke="currentColor" stroke-width="2.5"/></symbol>
-<symbol id="gren" overflow="visible"><path d="M-8,0 L-9,-36 Q0,-42 9,-36 L8,0Z" fill="currentColor"/><circle cx="0" cy="-46" r="6.5" fill="currentColor"/><path d="M-8,-52 Q0,-76 8,-52Z" fill="currentColor"/><path d="M12,-4 L12,-60 M12,-60 l0,-9" stroke="currentColor" stroke-width="2.5"/></symbol>
-<symbol id="person" overflow="visible"><path d="M-9,0 L-10,-38 Q0,-46 10,-38 L9,0Z" fill="currentColor"/><circle cx="0" cy="-50" r="7" fill="currentColor"/></symbol>
-<symbol id="hat" overflow="visible"><path d="M-9,0 L-10,-38 Q0,-46 10,-38 L9,0Z" fill="currentColor"/><circle cx="0" cy="-50" r="7" fill="currentColor"/><path d="M-12,-54 h24 v-4 h-24z" fill="currentColor"/><path d="M-7,-58 h14 v-8 h-14z" fill="currentColor"/></symbol>
-<symbol id="horse" overflow="visible"><path d="M-46,-62 Q-40,-92 -6,-92 L34,-92 Q52,-110 62,-124 L70,-122 L66,-96 Q76,-82 70,-70 L52,-66 L48,-2 L40,-2 L36,-62 L-24,-62 L-30,-2 L-38,-2 L-40,-48 Q-52,-44 -58,-30 Q-56,-52 -46,-62Z" fill="currentColor"/></symbol>
-<symbol id="cannon" overflow="visible"><path d="M-48,-30 L48,-44 L52,-34 L-44,-18Z" fill="currentColor"/><circle cx="-18" cy="-12" r="18" fill="none" stroke="currentColor" stroke-width="6"/><path d="M-60,-8 L-30,-14 L-30,-4 L-60,0Z" fill="currentColor"/></symbol>
-<symbol id="ship" overflow="visible"><path d="M-110,0 Q-90,36 -40,40 L80,40 Q120,34 140,-10 Z" fill="currentColor"/><path d="M-20,0 V-190 M40,0 V-170 M-80,0 V-120" stroke="currentColor" stroke-width="4"/><path d="M-60,-170 Q-20,-150 20,-170 V-70 Q-20,-52 -60,-70Z M0,-150 Q40,-134 80,-150 V-60 Q40,-44 0,-60Z M-110,-110 Q-80,-96 -50,-110 V-50 Q-80,-38 -110,-50Z" fill="currentColor" opacity=".92"/></symbol>
-<symbol id="pole" overflow="visible"><path d="M0,0 V-120" stroke="currentColor" stroke-width="3"/></symbol>
-<symbol id="paper" overflow="visible"><path d="M-14,-18 h28 v36 h-28z" fill="currentColor"/><path d="M-9,-10 h18 M-9,-3 h18 M-9,4 h12" stroke="#140d0a" stroke-width="1.6" opacity=".6"/></symbol>
+SYMBOLS = """
+<symbol id="sol" overflow="visible"><path d="M-6,0V-26H0V0ZM1,0V-26H7V0Z" fill="#e4dccb"/><path d="M-7,0V-7H0V0ZM1,0V-7H8V0Z" fill="#17110e"/><path d="M-9.5,-26L-10.5,-52Q0,-58 10.5,-52L9.5,-26Z" fill="currentColor"/><path d="M0,-52Q10,-52 10.5,-52L9.5,-26H0Z" fill="#000" opacity=".2"/><path d="M-9,-50L9,-30M9,-50L-9,-30" stroke="#e8e0d0" stroke-width="2.6"/><path d="M-10,-49L-14,-34M10,-49L13,-40" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/><circle cx="0" cy="-60" r="5.6" fill="#cf9f78"/><path d="M-6.5,-62h13v-13h-13Z" fill="#17110e"/><path d="M-6.5,-63h13v2h-13Z" fill="#d9a441"/><circle cx="0" cy="-77" r="2.6" fill="#b8312f"/><path d="M12,-6V-70" stroke="#4a3322" stroke-width="2.4"/><path d="M12,-70l-1.2,-9M12,-70l1.2,-9" stroke="#c8ccd0" stroke-width="1.6"/></symbol>
+<symbol id="sol_d" overflow="visible"><path d="M-6,0V-26H7V0Z M-9.5,-26L-10.5,-52Q0,-58 10.5,-52L9.5,-26Z" fill="currentColor"/><circle cx="0" cy="-60" r="5.6" fill="currentColor"/><path d="M-6.5,-62h13v-13h-13Z" fill="currentColor"/><path d="M12,-6V-78" stroke="currentColor" stroke-width="2.4"/></symbol>
+<symbol id="gren" overflow="visible"><path d="M-6,0V-26H0V0ZM1,0V-26H7V0Z" fill="#e4dccb"/><path d="M-7,0V-7H0V0ZM1,0V-7H8V0Z" fill="#17110e"/><path d="M-9.5,-26L-10.5,-52Q0,-58 10.5,-52L9.5,-26Z" fill="currentColor"/><path d="M0,-52Q10,-52 10.5,-52L9.5,-26H0Z" fill="#000" opacity=".2"/><path d="M-9,-50L9,-30M9,-50L-9,-30" stroke="#e8e0d0" stroke-width="2.6"/><path d="M-10,-49L-14,-34M10,-49L13,-40" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/><circle cx="0" cy="-60" r="5.6" fill="#cf9f78"/><path d="M-7.5,-63Q-9,-84 0,-88Q9,-84 7.5,-63Z" fill="#17110e"/><path d="M0,-88l3,-5" stroke="#b8312f" stroke-width="3"/><path d="M12,-6V-70" stroke="#4a3322" stroke-width="2.4"/><path d="M12,-70l-1.2,-9M12,-70l1.2,-9" stroke="#c8ccd0" stroke-width="1.6"/></symbol>
+<symbol id="gren_d" overflow="visible"><path d="M-6,0V-26H7V0Z M-9.5,-26L-10.5,-52Q0,-58 10.5,-52L9.5,-26Z" fill="currentColor"/><circle cx="0" cy="-60" r="5.6" fill="currentColor"/><path d="M-7.5,-63Q-9,-84 0,-88Q9,-84 7.5,-63Z" fill="currentColor"/><path d="M12,-6V-78" stroke="currentColor" stroke-width="2.4"/></symbol>
+<symbol id="person" overflow="visible"><path d="M-6,0V-24H0V0ZM1,0V-24H7V0Z" fill="#2a2024"/><path d="M-10,-24L-11,-50Q0,-57 11,-50L10,-24Z" fill="currentColor"/><path d="M0,-52Q10,-52 11,-50L10,-24H0Z" fill="#000" opacity=".2"/><circle cx="0" cy="-59" r="5.8" fill="#cf9f78"/><path d="M-6,-62Q0,-70 6,-62Z" fill="#2a1a14"/></symbol>
+<symbol id="person_d" overflow="visible"><path d="M-6,0V-24H7V0Z M-10,-24L-11,-50Q0,-57 11,-50L10,-24Z" fill="currentColor"/><circle cx="0" cy="-59" r="5.8" fill="currentColor"/></symbol>
+<symbol id="hat" overflow="visible"><path d="M-6,0V-24H0V0ZM1,0V-24H7V0Z" fill="#2a2024"/><path d="M-10,-24L-11,-50Q0,-57 11,-50L10,-24Z" fill="currentColor"/><path d="M0,-52Q10,-52 11,-50L10,-24H0Z" fill="#000" opacity=".2"/><circle cx="0" cy="-59" r="5.8" fill="#cf9f78"/><path d="M-10,-63h20v-3h-20ZM-6.5,-66h13v-11h-13Z" fill="#17110e"/></symbol>
+<symbol id="hat_d" overflow="visible"><path d="M-6,0V-24H7V0Z M-10,-24L-11,-50Q0,-57 11,-50L10,-24Z" fill="currentColor"/><circle cx="0" cy="-59" r="5.8" fill="currentColor"/><path d="M-10,-63h20v-3h-20ZM-6.5,-66h13v-11h-13Z" fill="currentColor"/></symbol>
+<symbol id="horse" overflow="visible"><ellipse cx="-2" cy="-64" rx="46" ry="22" fill="currentColor"/><path d="M28,-72Q44,-102 56,-116L74,-108Q66,-98 62,-86Q54,-72 46,-58Z" fill="currentColor"/><path d="M58,-116L88,-98L83,-89L62,-99Z" fill="currentColor"/><path d="M-30,-50L-35,0M-17,-47L-19,0M22,-47L26,0M36,-52L46,-5" stroke="currentColor" stroke-width="7.5" stroke-linecap="round"/><path d="M-44,-72Q-70,-62 -64,-22" stroke="currentColor" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M46,-104Q36,-88 33,-72" stroke="#140d0a" stroke-width="6" fill="none" opacity=".7"/><ellipse cx="-2" cy="-50" rx="42" ry="9" fill="#000" opacity=".16"/></symbol>
+<symbol id="cav" overflow="visible"><use href="#horse" color="#4a2e1e"/><path d="M-6,-72L-8,-100Q2,-106 12,-100L10,-72Z" fill="currentColor"/><path d="M-8,-98L-12,-82M10,-98L22,-86" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/><circle cx="2" cy="-109" r="5.4" fill="#cf9f78"/><path d="M-4,-111h12v-10h-12Z" fill="#17110e"/><path d="M22,-86L40,-120" stroke="#c8ccd0" stroke-width="2.4"/></symbol>
+<symbol id="cav_d" overflow="visible"><use href="#horse"/><path d="M-6,-72L-8,-100Q2,-106 12,-100L10,-72Z" fill="currentColor"/><circle cx="2" cy="-109" r="5.4" fill="currentColor"/><path d="M-4,-111h12v-10h-12Z" fill="currentColor"/><path d="M22,-86L40,-120" stroke="currentColor" stroke-width="2.4"/></symbol>
+<symbol id="cannon" overflow="visible"><path d="M-48,-30L48,-44L52,-34L-44,-18Z" fill="currentColor"/><circle cx="-18" cy="-12" r="18" fill="none" stroke="currentColor" stroke-width="6"/><path d="M-60,-8L-30,-14L-30,-4L-60,0Z" fill="currentColor"/></symbol>
+<symbol id="ship" overflow="visible"><path d="M-110,0Q-90,36 -40,40L80,40Q120,34 140,-10Z" fill="currentColor"/><path d="M-20,0V-190M40,0V-170M-80,0V-120" stroke="currentColor" stroke-width="4"/><path d="M-60,-170Q-20,-150 20,-170V-70Q-20,-52 -60,-70ZM0,-150Q40,-134 80,-150V-60Q40,-44 0,-60ZM-110,-110Q-80,-96 -50,-110V-50Q-80,-38 -110,-50Z" fill="currentColor" opacity=".92"/></symbol>
+<symbol id="pole" overflow="visible"><path d="M0,0V-120" stroke="currentColor" stroke-width="3"/></symbol>
+<symbol id="paper" overflow="visible"><path d="M-14,-18h28v36h-28Z" fill="currentColor"/></symbol>
 """
 
 
+def _lum(c):
+    try:
+        c = c.lstrip("#"); r, g, b = int(c[0:2], 16), int(c[2:4], 16), int(c[4:6], 16)
+        return (.299 * r + .587 * g + .114 * b) / 255
+    except Exception:
+        return 1
+
+
 def use(sym, x, y, s=1.0, col=INK, flip=False, extra=""):
+    if sym in ("sol", "gren", "person", "hat", "cav") and _lum(col) < .2:
+        sym += "_d"
     sx = -s if flip else s
     return f'<use href="#{sym}" transform="translate({f(x)},{f(y)}) scale({f(sx)},{f(s)})" color="{col}" {extra}/>'
 
@@ -130,7 +146,9 @@ def napoleon(x, y, s=1.0, costume="officer", flip=False, cls="nap", glow_col=Non
         if costume == "officer":
             g.append(f'<path d="M-24,-76 L24,-76" stroke="{RED}" stroke-width="6"/>')
     g.append(f'<path d="M-16,-124 Q2,-100 16,-120" fill="none" stroke="#120a0a" stroke-width="5" opacity=".7"/>')
-    g.append('<circle cx="0" cy="-160" r="14" fill="#2b1a17"/>')
+    if costume not in ("emperor", "grey"):
+        g.append('<path d="M-16,-4L-16,-62L-2,-62L-2,-4ZM2,-4L2,-62L16,-62L16,-4Z" fill="#e4dccb"/><path d="M-17,-28h15v28h-15ZM2,-28h15v28h-15Z" fill="#17110e"/><path d="M-24,-60h48v8h-48Z" fill="#27406f" opacity="0"/>')
+    g.append('<ellipse cx="0" cy="-161" rx="12.5" ry="15" fill="#cf9f78"/><path d="M2,-176Q14,-166 11,-150Q8,-168 2,-176Z" fill="#000" opacity=".16"/><path d="M-13,-166Q-12,-178 0,-177Q12,-178 13,-166Q8,-172 0,-171Q-8,-172 -13,-166Z" fill="#2a1a14"/>')
     if costume in ("officer", "grey", "cadet"):
         g.append('<path d="M-38,-168 Q0,-204 38,-168 L26,-160 Q0,-178 -26,-160Z" fill="#120a0a"/>')
     if costume == "emperor":
@@ -197,7 +215,7 @@ def town(seed, x0, x1, y, col, win=None, hmin=40, hmax=130, wmin=40, wmax=90):
 
 def smoke(seed, x, y, n, col, r0=40, rise=240, spread=160):
     r = random.Random(seed)
-    return "".join(f'<circle class="puff" cx="{x + r.uniform(-spread, spread):.0f}" cy="{y - r.uniform(0, rise):.0f}" r="{r0 * r.uniform(.6, 1.8):.0f}" fill="{col}" opacity="{r.uniform(.25, .6):.2f}"/>' for _ in range(n))
+    return "".join(f'<circle class="puff" cx="{x + r.uniform(-spread, spread):.0f}" cy="{y - r.uniform(0, rise):.0f}" r="{r0 * r.uniform(.6, 1.8):.0f}" fill="{col}" opacity="{r.uniform(.1, .26):.2f}"/>' for _ in range(n))
 
 
 def parchment(id_="par", w=1920, h=1080, c1="#f3e6c8", c2="#dcc79a"):
