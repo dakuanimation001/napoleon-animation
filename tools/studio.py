@@ -151,8 +151,6 @@ def napoleon(x, y, s=1.0, costume="officer", flip=False, cls="nap", glow_col=Non
     g.append('<ellipse cx="0" cy="-161" rx="12.5" ry="15" fill="#cf9f78"/><path d="M2,-176Q14,-166 11,-150Q8,-168 2,-176Z" fill="#000" opacity=".16"/><path d="M-13,-166Q-12,-178 0,-177Q12,-178 13,-166Q8,-172 0,-171Q-8,-172 -13,-166Z" fill="#2a1a14"/>')
     if costume in ("officer", "grey", "cadet"):
         g.append('<path d="M-38,-168 Q0,-204 38,-168 L26,-160 Q0,-178 -26,-160Z" fill="#120a0a"/>')
-    if costume == "emperor":
-        g.append(f'<path d="M-15,-170 Q0,-182 15,-170" fill="none" stroke="{GOLD}" stroke-width="4"/>')
     g.append("</g>")
     return "".join(g)
 

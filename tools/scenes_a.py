@@ -31,17 +31,21 @@ def scene1(d):
     # pope + attendants
     nave += f'<g><path d="M1170,800 l0,-90 q20,-24 40,0 l0,90z" fill="#e8e0d0" opacity=".85"/><path d="M1180,700 l20,-48 l20,48z" fill="{GOLD}"/><circle cx="1200" cy="690" r="13" fill="#2b1a17"/><rect x="1150" y="796" width="100" height="14" fill="#2a1a14"/></g>'
     nave += napoleon(960, 770, 1.5, "emperor", glow_col=GOLD)
-    nave += f'<g id="crown1"><path d="M920,0 q10,-34 20,-4 q10,-34 20,-4 q10,-34 20,-4 q10,-34 20,-4 v18 h-80z" fill="{GOLD}"/><ellipse cx="960" cy="14" rx="42" ry="7" fill="{GOLD}"/><circle cx="960" cy="-26" r="6" fill="#fff0c0"/></g>'
+    nave += f'<g id="crown1"><g transform="translate(960,0) scale(.5) translate(-960,0)"><path d="M918,10 L918,-16 L934,-2 L946,-26 L960,-4 L974,-26 L986,-2 L1002,-16 L1002,10Z" fill="{GOLD}" stroke="#b8862a" stroke-width="3"/><rect x="916" y="6" width="88" height="14" rx="4" fill="#e8b848"/><circle cx="960" cy="-30" r="6" fill="#fff0c0"/><circle cx="946" cy="13" r="3.5" fill="#b8312f"/><circle cx="974" cy="13" r="3.5" fill="#2f4f9e"/></g></g>'
     nave += f'<g id="glint1" opacity="0">{glow(960, 520, 160, "#fff0c0", op=.9)}</g>'
     a1 = ('gsap.set("#crown1",{x:0,y:700});'
           'mv("#crown1",5.2,1.4,{y:300},"power2.inOut");mv("#crown1",6.6,.6,{y:0+250},"power1.in");'
           'mv("#crown1",8.0,1.4,{y:-30-30+310-310+330-30},"power2.out");'
           'flash("#glint1",8.4,1.2);sway("#crwdL",3,10,3,5);sway("#crwdR",3,10,-3,5);')
     # fix crown path: raise from altar (y~700) to above the head, then lower onto head (~ y 555)
-    a1 = ('gsap.set("#crown1",{x:0,y:690});'
-          'mv("#crown1",5.4,1.6,{y:350},"power2.inOut");mv("#crown1",7.0,1.4,{y:528},"power2.inOut");'
-          'flash("#glint1",8.3,1.4);sway("#crwdL",3,10,3,5);sway("#crwdR",3,10,-3,5);')
-    s1 = Shot(0, nave, cam=(1.0, 1.28, 0, 0, 0, 0, 960, 560), lt=("Notre-Dame, Paris", "2 December 1804", 2.2, 4.8), anim=a1, fade_in=0.01)
+    a1 = ("gsap.set('#crown1',{x:0,y:690});"
+          "mv('#crown1',5.4,1.6,{y:350},'power2.inOut');mv('#crown1',7.0,1.6,{y:508},'power2.inOut');"
+          "flash('#glint1',8.7,1.4);sway('#crwdL',3,10,3,5);sway('#crwdR',3,10,-3,5);"
+          "tl.fromTo('#cam0',{scale:1,x:0,y:0,svgOrigin:'960 540'},{scale:1.12,duration:4.8,ease:'none',svgOrigin:'960 540'},0);"
+          "tl.to('#cam0',{scale:2.5,x:0,y:88,svgOrigin:'960 540',duration:2.4,ease:'power2.inOut'},4.8);"
+          "tl.to('#cam0',{scale:2.5,x:0,y:88,svgOrigin:'960 540',duration:2.2,ease:'none'},7.2);"
+          "tl.to('#cam0',{scale:1.25,x:0,y:0,svgOrigin:'960 540',duration:2.2,ease:'power2.inOut'},9.4);")
+    s1 = Shot(0, nave, cam=None, lt=("Notre-Dame, Paris", "2 December 1804", 2.2, 4.8), anim=a1, fade_in=0.01)
     # --- island coast with cadet + title
     c = sky("c1", [(0, "#1b1a33"), (.4, "#6a3b4e"), (.7, "#d9743a"), (1, "#f2b05a")])
     c += stars(4, 60, 420) + glow(1330, 700, 420, "#ffd27a", "#ffe9a8", .9)
