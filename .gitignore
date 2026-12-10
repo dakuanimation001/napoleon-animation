@@ -29,3 +29,8 @@ tmp/
 # HyperFrames working data
 napoleon/.hyperframes/
 napoleon/renders/
+napoleon/scenes/*/vendor/
+napoleon/scenes/*/lib/
+napoleon/scenes/*/.hyperframes/
+napoleon/renders/
+node_modules/

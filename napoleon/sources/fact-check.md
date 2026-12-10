@@ -173,3 +173,6 @@ Limits of this research:
 3. Bank of France wording was softened to "backed the creation of"; confirm you are happy with it.
 4. Run the pronunciation test on the chosen voice for: Ajaccio, Joséphine, Marengo, Austerlitz, Les Invalides, Pratzen.
 5. Optional: cross-check the slavery section against Lentz or Branda before publishing the film.
+
+## Note on the 3-minute cut
+The final 3:09 film uses a shortened narration (`narration.json`). The full 5:13 text is kept in `narration_long.json`. Every claim in the short text is a subset of, or a compression of, claims verified above. Dropped detail: exact days at Toulon, the Bank of France, Marengo, the Treaty name and several dates.

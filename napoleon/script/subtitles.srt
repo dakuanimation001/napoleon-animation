@@ -1,375 +1,231 @@
 1
-00:00:01,950 --> 00:00:04,323
+00:00:01,450 --> 00:00:03,762
 December 2, 1804.
 
 2
-00:00:04,645 --> 00:00:09,479
-Inside Notre-Dame, a man takes a crown,
-and places it on his own head.
+00:00:04,040 --> 00:00:07,450
+Inside Notre-Dame,
+a man crowns himself emperor.
 
 3
-00:00:09,751 --> 00:00:11,351
-Nearly 20 years earlier,
+00:00:07,706 --> 00:00:11,778
+Twenty years earlier, he was
+an unknown officer from a small island.
 
 4
-00:00:11,488 --> 00:00:15,681
-he was a 16-year-old artillery
-officer from a small island.
-
-5
-00:00:16,022 --> 00:00:19,083
+00:00:12,008 --> 00:00:14,898
 This is the story of Napoleon Bonaparte.
 
+5
+00:00:15,750 --> 00:00:20,714
+Napoleon was born in Ajaccio,
+Corsica, in 1769.
+
 6
-00:00:20,650 --> 00:00:26,429
-He was born on 15 August, 1769,
-in Ajaccio, Corsica,
+00:00:21,055 --> 00:00:26,745
+He trained at French military schools
+and joined the artillery in 1785.
 
 7
-00:00:26,592 --> 00:00:29,201
-just as the island came under French rule.
+00:00:27,650 --> 00:00:33,217
+In 1793, at Toulon, his guns drove
+the British fleet from the harbor.
 
 8
-00:00:29,652 --> 00:00:34,667
-Sent to military schools in France,
-he graduated in 1785,
+00:00:33,538 --> 00:00:35,695
+At 24, he was a general.
 
 9
-00:00:34,839 --> 00:00:38,603
-ranked 42nd of 58,
-and joined the artillery.
+00:00:36,550 --> 00:00:38,736
+In October 1795,
 
 10
-00:00:40,250 --> 00:00:42,544
-Then the Revolution changed everything.
+00:00:38,929 --> 00:00:43,197
+he crushed a royalist uprising
+in Paris with cannon fire,
 
 11
-00:00:42,775 --> 00:00:48,058
-In August 1793, royalists handed
-the port of Toulon to the British fleet.
-
-12
-00:00:48,335 --> 00:00:50,988
-Captain Bonaparte,
-commanding the artillery,
-
-13
-00:00:51,075 --> 00:00:53,531
-targeted the hill forts above the harbor.
-
-14
-00:00:53,824 --> 00:00:57,099
-The assault began
-at midnight on 16 December.
-
-15
-00:00:57,406 --> 00:01:01,948
-Two days later, Toulon fell,
-and at 24, he was a general.
-
-16
-00:01:03,550 --> 00:01:08,690
-In October 1795, royalists marched
-on the government in Paris.
-
-17
-00:01:09,043 --> 00:01:13,526
-Bonaparte, summoned by Paul Barras,
-met them with cannon fire.
-
-18
-00:01:13,777 --> 00:01:16,674
-His reward was command
+00:00:43,434 --> 00:00:46,250
+and was given command
 of the army in Italy.
 
-19
-00:01:18,250 --> 00:01:23,306
-In March 1796, aged 26,
-he took over an underfunded,
+12
+00:00:47,150 --> 00:00:50,937
+In Italy, he married Joséphine,
+and won victories at Lodi,
 
-20
-00:01:23,326 --> 00:01:27,424
-demoralized army,
-and married Joséphine days before leaving.
+13
+00:00:50,957 --> 00:00:52,525
+Arcole and Rivoli.
 
-21
-00:01:27,756 --> 00:01:30,370
-Within two years, victories at Lodi,
+14
+00:00:52,753 --> 00:00:54,131
+Austria made peace.
 
-22
-00:01:30,390 --> 00:01:35,461
-Arcole and Rivoli helped force Austria
-to sign the Treaty of Campo Formio.
-
-23
-00:01:35,779 --> 00:01:37,457
+15
+00:00:54,289 --> 00:00:55,878
 France had a new hero.
 
+16
+00:00:56,750 --> 00:01:00,148
+In 1798, he led an army to Egypt.
+
+17
+00:01:00,425 --> 00:01:04,250
+Victory at the Pyramids was
+followed by disaster at the Nile,
+
+18
+00:01:04,394 --> 00:01:06,747
+where Nelson destroyed the French fleet.
+
+19
+00:01:06,956 --> 00:01:09,225
+He slipped away and sailed home.
+
+20
+00:01:10,150 --> 00:01:15,176
+On 9 November, 1799,
+he and his allies seized power.
+
+21
+00:01:15,442 --> 00:01:17,820
+By the next day, he was First Consul.
+
+22
+00:01:18,750 --> 00:01:22,587
+As First Consul,
+he rebuilt France: a national bank,
+
+23
+00:01:22,648 --> 00:01:28,051
+a Concordat with the Pope, and in 1802,
+a vote making him Consul for life.
+
 24
-00:01:39,050 --> 00:01:43,003
-In 1798, he led 40,000 men to Egypt.
-
-25
-00:01:43,325 --> 00:01:47,616
-At the Pyramids, his squares broke
-the charge of the Mamluk cavalry.
-
-26
-00:01:47,947 --> 00:01:52,003
-But 11 days later, Nelson destroyed
-the French fleet at the Nile,
-
-27
-00:01:52,084 --> 00:01:53,462
-stranding the army.
-
-28
-00:01:53,796 --> 00:01:59,248
-In 1799, Bonaparte slipped past
-the British navy and sailed home.
-
-29
-00:02:00,850 --> 00:02:02,527
-The Directory was failing.
-
-30
-00:02:02,824 --> 00:02:08,455
-On 9 November, 1799, Bonaparte
-and his allies moved to seize power.
-
-31
-00:02:08,758 --> 00:02:10,215
-When his speech faltered,
-
-32
-00:02:10,235 --> 00:02:14,002
-his brother Lucien and General Murat
-sent in the grenadiers.
-
-33
-00:02:14,344 --> 00:02:17,566
-By the end of the next day,
-France had a new government,
-
-34
-00:02:17,586 --> 00:02:19,079
-and he was First Consul.
-
-35
-00:02:20,650 --> 00:02:23,285
-As First Consul, he rebuilt France.
-
-36
-00:02:23,530 --> 00:02:26,922
-Even a narrow escape
-at Marengo was sold as glory.
-
-37
-00:02:27,207 --> 00:02:29,818
-He backed the creation
-of the Bank of France,
-
-38
-00:02:29,838 --> 00:02:33,428
-signed a Concordat with the Pope,
-and in 1802,
-
-39
-00:02:33,567 --> 00:02:35,830
-a vote made him Consul for life.
-
-40
-00:02:37,450 --> 00:02:38,858
+00:01:28,950 --> 00:01:30,358
 But power had a price.
 
-41
-00:02:39,130 --> 00:02:42,877
+25
+00:01:30,568 --> 00:01:34,431
 In 1802, he moved to restore
-slavery in the French colonies,
+slavery in the French colonies.
 
-42
-00:02:43,034 --> 00:02:46,086
-which the Revolution
-had abolished in 1794.
-
-43
-00:02:46,373 --> 00:02:50,851
+26
+00:01:34,723 --> 00:01:39,280
 In Saint-Domingue, his army was defeated,
 and Haiti became independent.
 
-44
-00:02:51,113 --> 00:02:54,258
+27
+00:01:39,538 --> 00:01:42,765
 Elsewhere, slavery lasted until 1848.
 
-45
-00:02:54,549 --> 00:02:58,032
-At home, political clubs were
-banned, critics were watched,
+28
+00:01:43,021 --> 00:01:45,277
+At home, political clubs were banned,
 
-46
-00:02:58,158 --> 00:03:02,051
+29
+00:01:45,460 --> 00:01:49,375
 and the newspapers of Paris shrank
 from more than 70 to just four,
 
-47
-00:03:02,228 --> 00:03:03,934
+30
+00:01:49,538 --> 00:01:51,244
 all under government control.
 
-48
-00:03:05,550 --> 00:03:09,977
-In March 1804, his Civil Code
-gave France one set of laws,
+31
+00:01:52,150 --> 00:01:55,074
+His Civil Code gave France
+one set of laws,
 
-49
-00:03:10,113 --> 00:03:11,924
-equal for all male citizens,
-
-50
-00:03:12,112 --> 00:03:15,448
+32
+00:01:55,257 --> 00:01:58,727
 though it strengthened men's
 authority over their families.
 
-51
-00:03:15,468 --> 00:03:17,468
-That December came the coronation.
+33
+00:01:58,840 --> 00:02:02,874
+At Austerlitz, he split
+a larger Russian and Austrian army,
 
-52
-00:03:17,754 --> 00:03:20,569
-A year later, to the day, at Austerlitz,
+34
+00:02:02,905 --> 00:02:04,052
+and crushed it.
 
-53
-00:03:20,702 --> 00:03:25,408
-about 70,000 Frenchmen faced some
-90,000 Russians and Austrians.
-
-54
-00:03:25,686 --> 00:03:29,134
-He split their army
-at the Pratzen Heights, and crushed it.
-
-55
-00:03:29,154 --> 00:03:30,886
+35
+00:02:04,072 --> 00:02:05,876
 It was his greatest victory.
 
-56
-00:03:32,450 --> 00:03:34,157
-But victory fed ambition.
+36
+00:02:06,750 --> 00:02:08,010
+But ambition grew.
 
-57
-00:03:34,443 --> 00:03:38,731
-In June 1812, he marched into Russia
-with roughly half a million men,
+37
+00:02:08,245 --> 00:02:12,479
+In 1812, he invaded Russia
+with roughly half a million men.
 
-58
-00:03:38,824 --> 00:03:40,570
-drawn from across his empire.
+38
+00:02:12,795 --> 00:02:17,775
+Moscow burned, no surrender came,
+and hunger and cold destroyed the army.
 
-59
-00:03:40,829 --> 00:03:44,053
-He reached Moscow in September,
-but the city burned,
-
-60
-00:03:44,148 --> 00:03:45,630
-and no surrender came.
-
-61
-00:03:45,867 --> 00:03:47,706
-After a month, he turned back.
-
-62
-00:03:47,928 --> 00:03:51,188
-Hunger, cold and Cossack
-raids destroyed the army.
-
-63
-00:03:51,385 --> 00:03:53,203
-Only a fraction came home.
-
-64
-00:03:54,750 --> 00:03:56,479
+39
+00:02:18,650 --> 00:02:20,400
 Europe rose against him.
 
-65
-00:03:56,703 --> 00:04:02,301
-In October 1813, at Leipzig,
-the Battle of the Nations, he was beaten.
+40
+00:02:20,666 --> 00:02:24,758
+Beaten at Leipzig,
+he abdicated in April 1814,
 
-66
-00:04:02,669 --> 00:04:06,620
-Paris fell at the end of March,
-and in April 1814,
+41
+00:02:24,930 --> 00:02:27,176
+and was sent to the island of Elba.
 
-67
-00:04:06,699 --> 00:04:10,078
-he abdicated and was sent
-to the island of Elba.
+42
+00:02:28,050 --> 00:02:33,146
+He escaped in 1815, and the soldiers
+sent to stop him joined him instead.
 
-68
-00:04:11,650 --> 00:04:13,833
-Less than a year later, he escaped.
+43
+00:02:33,518 --> 00:02:37,101
+But at Waterloo, Wellington held,
+the Prussians arrived,
 
-69
-00:04:14,173 --> 00:04:18,488
-In March 1815, he landed in France
-with about a thousand men,
-
-70
-00:04:18,681 --> 00:04:21,828
-and the soldiers sent to stop
-him joined him instead.
-
-71
-00:04:22,225 --> 00:04:27,383
-But on 18 June, at Waterloo,
-Wellington held, the Prussians arrived,
-
-72
-00:04:27,532 --> 00:04:29,476
+44
+00:02:37,247 --> 00:02:39,177
 and the Imperial Guard broke.
 
-73
-00:04:31,050 --> 00:04:35,651
+45
+00:02:40,050 --> 00:02:45,358
 He was exiled to Saint Helena,
-a remote island in the South Atlantic.
+and died there on 5 May, 1821,
 
-74
-00:04:35,929 --> 00:04:37,997
-There, he dictated his memoirs.
+46
+00:02:45,453 --> 00:02:46,766
+aged 51.
 
-75
-00:04:38,207 --> 00:04:42,567
-He died on 5 May, 1821, aged 51.
+47
+00:02:47,650 --> 00:02:51,851
+His remains returned to Paris,
+and rest beneath Les Invalides.
 
-76
-00:04:42,833 --> 00:04:45,279
-The cause of death is still debated.
-
-77
-00:04:46,850 --> 00:04:50,593
-Nineteen years later,
-France brought his remains home to Paris.
-
-78
-00:04:50,835 --> 00:04:53,776
-They rest today beneath
-the dome of Les Invalides.
-
-79
-00:04:53,978 --> 00:04:58,298
+48
+00:02:52,128 --> 00:02:56,400
 His wars cost countless lives,
 and his rule silenced opposition.
 
-80
-00:04:58,604 --> 00:05:02,325
-Yet his Civil Code influenced
-laws across Europe and beyond.
+49
+00:02:56,701 --> 00:02:59,409
+Yet his Civil Code shaped
+laws across Europe.
 
-81
-00:05:02,652 --> 00:05:05,223
+50
+00:02:59,726 --> 00:03:02,236
 Soldier, reformer, autocrat:
 
-82
-00:05:05,436 --> 00:05:08,827
+51
+00:03:02,406 --> 00:03:05,763
 Napoleon remains one of history's
 most debated figures.

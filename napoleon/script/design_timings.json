@@ -1,0 +1,160 @@
+{
+ "voice": "bm_george",
+ "speed": 0.95,
+ "pad_between_scenes": 1.7,
+ "lead_in": 2.0,
+ "end_card": 3.0,
+ "total_seconds": 313.5,
+ "scenes": [
+  {
+   "id": 1,
+   "title": "The Crown",
+   "words": 39,
+   "speech_seconds": 17.02,
+   "start": 0.0,
+   "duration": 20.7,
+   "narration_start": 2.0,
+   "end": 20.7
+  },
+  {
+   "id": 2,
+   "title": "An Island Boy",
+   "words": 40,
+   "speech_seconds": 17.86,
+   "start": 20.7,
+   "duration": 19.6,
+   "narration_start": 20.7,
+   "end": 40.3
+  },
+  {
+   "id": 3,
+   "title": "Toulon",
+   "words": 53,
+   "speech_seconds": 21.59,
+   "start": 40.3,
+   "duration": 23.3,
+   "narration_start": 40.3,
+   "end": 63.6
+  },
+  {
+   "id": 4,
+   "title": "Whiff of Grapeshot",
+   "words": 30,
+   "speech_seconds": 13.03,
+   "start": 63.6,
+   "duration": 14.7,
+   "narration_start": 63.6,
+   "end": 78.3
+  },
+  {
+   "id": 5,
+   "title": "Italy",
+   "words": 43,
+   "speech_seconds": 19.11,
+   "start": 78.3,
+   "duration": 20.8,
+   "narration_start": 78.3,
+   "end": 99.1
+  },
+  {
+   "id": 6,
+   "title": "Egypt",
+   "words": 49,
+   "speech_seconds": 20.1,
+   "start": 99.1,
+   "duration": 21.8,
+   "narration_start": 99.1,
+   "end": 120.9
+  },
+  {
+   "id": 7,
+   "title": "Brumaire",
+   "words": 50,
+   "speech_seconds": 18.13,
+   "start": 120.9,
+   "duration": 19.8,
+   "narration_start": 120.9,
+   "end": 140.7
+  },
+  {
+   "id": 8,
+   "title": "The Consul",
+   "words": 42,
+   "speech_seconds": 15.08,
+   "start": 140.7,
+   "duration": 16.8,
+   "narration_start": 140.7,
+   "end": 157.5
+  },
+  {
+   "id": 9,
+   "title": "The Other Ledger",
+   "words": 67,
+   "speech_seconds": 26.35,
+   "start": 157.5,
+   "duration": 28.1,
+   "narration_start": 157.5,
+   "end": 185.6
+  },
+  {
+   "id": 10,
+   "title": "Emperor",
+   "words": 66,
+   "speech_seconds": 25.24,
+   "start": 185.6,
+   "duration": 26.9,
+   "narration_start": 185.6,
+   "end": 212.5
+  },
+  {
+   "id": 11,
+   "title": "Russia",
+   "words": 55,
+   "speech_seconds": 20.65,
+   "start": 212.5,
+   "duration": 22.3,
+   "narration_start": 212.5,
+   "end": 234.8
+  },
+  {
+   "id": 12,
+   "title": "The Fall",
+   "words": 40,
+   "speech_seconds": 15.21,
+   "start": 234.8,
+   "duration": 16.9,
+   "narration_start": 234.8,
+   "end": 251.7
+  },
+  {
+   "id": 13,
+   "title": "Waterloo",
+   "words": 48,
+   "speech_seconds": 17.73,
+   "start": 251.7,
+   "duration": 19.4,
+   "narration_start": 251.7,
+   "end": 271.1
+  },
+  {
+   "id": 14,
+   "title": "Saint Helena",
+   "words": 36,
+   "speech_seconds": 14.12,
+   "start": 271.1,
+   "duration": 15.8,
+   "narration_start": 271.1,
+   "end": 286.9
+  },
+  {
+   "id": 15,
+   "title": "Legacy",
+   "words": 50,
+   "speech_seconds": 21.87,
+   "start": 286.9,
+   "duration": 26.6,
+   "narration_start": 286.9,
+   "end": 313.5
+  }
+ ]
+}

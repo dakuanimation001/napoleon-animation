@@ -1,0 +1,126 @@
+{
+ "fps": 30,
+ "total_frames": 5679,
+ "scenes": [
+  {
+   "id": 1,
+   "start_frame": 0,
+   "frames": 474,
+   "start": 0.0,
+   "duration": 15.8,
+   "design_duration": 0
+  },
+  {
+   "id": 2,
+   "start_frame": 474,
+   "frames": 357,
+   "start": 15.8,
+   "duration": 11.9,
+   "design_duration": 0
+  },
+  {
+   "id": 3,
+   "start_frame": 831,
+   "frames": 267,
+   "start": 27.7,
+   "duration": 8.9,
+   "design_duration": 0
+  },
+  {
+   "id": 4,
+   "start_frame": 1098,
+   "frames": 318,
+   "start": 36.6,
+   "duration": 10.6,
+   "design_duration": 0
+  },
+  {
+   "id": 5,
+   "start_frame": 1416,
+   "frames": 288,
+   "start": 47.2,
+   "duration": 9.6,
+   "design_duration": 0
+  },
+  {
+   "id": 6,
+   "start_frame": 1704,
+   "frames": 402,
+   "start": 56.8,
+   "duration": 13.4,
+   "design_duration": 0
+  },
+  {
+   "id": 7,
+   "start_frame": 2106,
+   "frames": 258,
+   "start": 70.2,
+   "duration": 8.6,
+   "design_duration": 0
+  },
+  {
+   "id": 8,
+   "start_frame": 2364,
+   "frames": 306,
+   "start": 78.8,
+   "duration": 10.2,
+   "design_duration": 0
+  },
+  {
+   "id": 9,
+   "start_frame": 2670,
+   "frames": 696,
+   "start": 89.0,
+   "duration": 23.2,
+   "design_duration": 0
+  },
+  {
+   "id": 10,
+   "start_frame": 3366,
+   "frames": 438,
+   "start": 112.2,
+   "duration": 14.6,
+   "design_duration": 0
+  },
+  {
+   "id": 11,
+   "start_frame": 3804,
+   "frames": 357,
+   "start": 126.8,
+   "duration": 11.9,
+   "design_duration": 0
+  },
+  {
+   "id": 12,
+   "start_frame": 4161,
+   "frames": 282,
+   "start": 138.7,
+   "duration": 9.4,
+   "design_duration": 0
+  },
+  {
+   "id": 13,
+   "start_frame": 4443,
+   "frames": 360,
+   "start": 148.1,
+   "duration": 12.0,
+   "design_duration": 0
+  },
+  {
+   "id": 14,
+   "start_frame": 4803,
+   "frames": 228,
+   "start": 160.1,
+   "duration": 7.6,
+   "design_duration": 0
+  },
+  {
+   "id": 15,
+   "start_frame": 5031,
+   "frames": 648,
+   "start": 167.7,
+   "duration": 21.6,
+   "design_duration": 0
+  }
+ ]
+}

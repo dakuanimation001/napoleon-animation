@@ -6,106 +6,106 @@
    "id": 1,
    "title": "The Crown",
    "act": "Hook",
-   "text": "December second, eighteen oh-four. Inside Notre-Dame, a man takes a crown, and places it on his own head. Nearly twenty years earlier, he was a sixteen-year-old artillery officer from a small island. This is the story of Napoleon Bonaparte.",
-   "words": 39
+   "text": "December second, eighteen oh-four. Inside Notre-Dame, a man crowns himself emperor. Twenty years earlier, he was an unknown officer from a small island. This is the story of Napoleon Bonaparte.",
+   "words": 30
   },
   {
    "id": 2,
    "title": "An Island Boy",
    "act": "I",
-   "text": "He was born on the fifteenth of August, seventeen sixty-nine, in Ajaccio, Corsica, just as the island came under French rule. Sent to military schools in France, he graduated in seventeen eighty-five, ranked forty-second of fifty-eight, and joined the artillery.",
-   "words": 40
+   "text": "Napoleon was born in Ajaccio, Corsica, in seventeen sixty-nine. He trained at French military schools and joined the artillery in seventeen eighty-five.",
+   "words": 22
   },
   {
    "id": 3,
    "title": "Toulon",
    "act": "I",
-   "text": "Then the Revolution changed everything. In August seventeen ninety-three, royalists handed the port of Toulon to the British fleet. Captain Bonaparte, commanding the artillery, targeted the hill forts above the harbor. The assault began at midnight on the sixteenth of December. Two days later, Toulon fell, and at twenty-four, he was a general.",
-   "words": 53
+   "text": "In seventeen ninety-three, at Toulon, his guns drove the British fleet from the harbor. At twenty-four, he was a general.",
+   "words": 20
   },
   {
    "id": 4,
    "title": "Whiff of Grapeshot",
    "act": "I",
-   "text": "In October seventeen ninety-five, royalists marched on the government in Paris. Bonaparte, summoned by Paul Barras, met them with cannon fire. His reward was command of the army in Italy.",
-   "words": 30
+   "text": "In October seventeen ninety-five, he crushed a royalist uprising in Paris with cannon fire, and was given command of the army in Italy.",
+   "words": 23
   },
   {
    "id": 5,
    "title": "Italy",
    "act": "I",
-   "text": "In March seventeen ninety-six, aged twenty-six, he took over an underfunded, demoralized army, and married Joséphine days before leaving. Within two years, victories at Lodi, Arcole and Rivoli helped force Austria to sign the Treaty of Campo Formio. France had a new hero.",
-   "words": 43
+   "text": "In Italy, he married Joséphine, and won victories at Lodi, Arcole and Rivoli. Austria made peace. France had a new hero.",
+   "words": 21
   },
   {
    "id": 6,
    "title": "Egypt",
    "act": "I",
-   "text": "In seventeen ninety-eight, he led forty thousand men to Egypt. At the Pyramids, his squares broke the charge of the Mamluk cavalry. But eleven days later, Nelson destroyed the French fleet at the Nile, stranding the army. In seventeen ninety-nine, Bonaparte slipped past the British navy and sailed home.",
-   "words": 49
+   "text": "In seventeen ninety-eight, he led an army to Egypt. Victory at the Pyramids was followed by disaster at the Nile, where Nelson destroyed the French fleet. He slipped away and sailed home.",
+   "words": 32
   },
   {
    "id": 7,
    "title": "Brumaire",
    "act": "II",
-   "text": "The Directory was failing. On the ninth of November, seventeen ninety-nine, Bonaparte and his allies moved to seize power. When his speech faltered, his brother Lucien and General Murat sent in the grenadiers. By the end of the next day, France had a new government, and he was First Consul.",
-   "words": 50
+   "text": "On the ninth of November, seventeen ninety-nine, he and his allies seized power. By the next day, he was First Consul.",
+   "words": 21
   },
   {
    "id": 8,
    "title": "The Consul",
    "act": "II",
-   "text": "As First Consul, he rebuilt France. Even a narrow escape at Marengo was sold as glory. He backed the creation of the Bank of France, signed a Concordat with the Pope, and in eighteen oh-two, a vote made him Consul for life.",
-   "words": 42
+   "text": "As First Consul, he rebuilt France: a national bank, a Concordat with the Pope, and in eighteen oh-two, a vote making him Consul for life.",
+   "words": 25
   },
   {
    "id": 9,
    "title": "The Other Ledger",
    "act": "II",
-   "text": "But power had a price. In eighteen oh-two, he moved to restore slavery in the French colonies, which the Revolution had abolished in seventeen ninety-four. In Saint-Domingue, his army was defeated, and Haiti became independent. Elsewhere, slavery lasted until eighteen forty-eight. At home, political clubs were banned, critics were watched, and the newspapers of Paris shrank from more than seventy to just four, all under government control.",
-   "words": 67
+   "text": "But power had a price. In eighteen oh-two, he moved to restore slavery in the French colonies. In Saint-Domingue, his army was defeated, and Haiti became independent. Elsewhere, slavery lasted until eighteen forty-eight. At home, political clubs were banned, and the newspapers of Paris shrank from more than seventy to just four, all under government control.",
+   "words": 56
   },
   {
    "id": 10,
    "title": "Emperor",
    "act": "II",
-   "text": "In March eighteen oh-four, his Civil Code gave France one set of laws, equal for all male citizens, though it strengthened men's authority over their families. That December came the coronation. A year later, to the day, at Austerlitz, about seventy thousand Frenchmen faced some ninety thousand Russians and Austrians. He split their army at the Pratzen Heights, and crushed it. It was his greatest victory.",
-   "words": 66
+   "text": "His Civil Code gave France one set of laws, though it strengthened men's authority over their families. At Austerlitz, he split a larger Russian and Austrian army, and crushed it. It was his greatest victory.",
+   "words": 35
   },
   {
    "id": 11,
    "title": "Russia",
    "act": "III",
-   "text": "But victory fed ambition. In June eighteen twelve, he marched into Russia with roughly half a million men, drawn from across his empire. He reached Moscow in September, but the city burned, and no surrender came. After a month, he turned back. Hunger, cold and Cossack raids destroyed the army. Only a fraction came home.",
-   "words": 55
+   "text": "But ambition grew. In eighteen twelve, he invaded Russia with roughly half a million men. Moscow burned, no surrender came, and hunger and cold destroyed the army.",
+   "words": 27
   },
   {
    "id": 12,
    "title": "The Fall",
    "act": "III",
-   "text": "Europe rose against him. In October eighteen thirteen, at Leipzig, the Battle of the Nations, he was beaten. Paris fell at the end of March, and in April eighteen fourteen, he abdicated and was sent to the island of Elba.",
-   "words": 40
+   "text": "Europe rose against him. Beaten at Leipzig, he abdicated in April eighteen fourteen, and was sent to the island of Elba.",
+   "words": 21
   },
   {
    "id": 13,
    "title": "Waterloo",
    "act": "III",
-   "text": "Less than a year later, he escaped. In March eighteen fifteen, he landed in France with about a thousand men, and the soldiers sent to stop him joined him instead. But on the eighteenth of June, at Waterloo, Wellington held, the Prussians arrived, and the Imperial Guard broke.",
-   "words": 48
+   "text": "He escaped in eighteen fifteen, and the soldiers sent to stop him joined him instead. But at Waterloo, Wellington held, the Prussians arrived, and the Imperial Guard broke.",
+   "words": 28
   },
   {
    "id": 14,
    "title": "Saint Helena",
    "act": "Conclusion",
-   "text": "He was exiled to Saint Helena, a remote island in the South Atlantic. There, he dictated his memoirs. He died on the fifth of May, eighteen twenty-one, aged fifty-one. The cause of death is still debated.",
-   "words": 36
+   "text": "He was exiled to Saint Helena, and died there on the fifth of May, eighteen twenty-one, aged fifty-one.",
+   "words": 18
   },
   {
    "id": 15,
    "title": "Legacy",
    "act": "Conclusion",
-   "text": "Nineteen years later, France brought his remains home to Paris. They rest today beneath the dome of Les Invalides. His wars cost countless lives, and his rule silenced opposition. Yet his Civil Code influenced laws across Europe and beyond. Soldier, reformer, autocrat: Napoleon remains one of history's most debated figures.",
-   "words": 50
+   "text": "His remains returned to Paris, and rest beneath Les Invalides. His wars cost countless lives, and his rule silenced opposition. Yet his Civil Code shaped laws across Europe. Soldier, reformer, autocrat: Napoleon remains one of history's most debated figures.",
+   "words": 39
   }
  ],
  "respell": {

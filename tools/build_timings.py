@@ -10,7 +10,7 @@ root = pathlib.Path(__file__).resolve().parent.parent
 nar = json.loads((root / "napoleon/script/narration.json").read_text())
 src = json.loads((pathlib.Path(sys.argv[1]) / "timings.json").read_text())
 
-PAD, LEAD, TAIL = 1.7, 2.0, 3.0   # pause after each scene, opening silence, end card
+PAD, LEAD, TAIL = 1.0, 1.5, 2.6   # pause after each scene, opening silence, end card
 cur, rows = 0.0, []
 n = len(src["scenes"])
 for i, s in enumerate(src["scenes"]):
